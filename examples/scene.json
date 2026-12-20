@@ -1,0 +1,1 @@
+{"title":"Dhaka Dawn","width":800,"height":600,"background":"#0A1F44","text":"ঢাকা","elements":[{"kind":"circle","x":640,"y":120,"size":110,"fill":"#F4D35E","label":"sun","animation":"fade"},{"kind":"polygon","x":300,"y":430,"size":260,"fill":"#2A9D8F","label":"mountain"}]}
