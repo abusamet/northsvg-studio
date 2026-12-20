@@ -1,0 +1,15 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+[project]
+name="northsvg-studio"
+version="0.1.0"
+description="Unified SVG generation: image, SMIL animation, text and audio in one file"
+readme="README.md"
+requires-python=">=3.11"
+license={text="MIT"}
+authors=[{name="Abu Samet Ibna Haque"}]
+[project.scripts]
+northsvg-studio="northsvg_studio.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
